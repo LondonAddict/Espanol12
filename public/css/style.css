@@ -298,6 +298,12 @@ button:disabled { opacity: 0.5; cursor: not-allowed; }
 .price-feedback.correct { color: var(--color-accent); }
 .price-feedback.incorrect { color: var(--color-primary); }
 
+/* Phrase practice (Clase 11, Part 2A/2B) */
+.pp-task { font-size: 1.25rem; font-weight: 600; margin: 0 0 0.75rem; }
+.pp-hint { color: var(--color-muted); margin: 0 0 0.75rem; }
+.pp-note { color: var(--color-muted); font-size: 0.9rem; margin: 0.5rem 0; }
+.pp-reply { margin-top: 0.5rem; display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+
 /* Listening drills - jump-to-item row */
 .jump-row {
   display: flex;

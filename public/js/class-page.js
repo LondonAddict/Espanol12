@@ -193,6 +193,30 @@ async function initClassPage() {
     if (listenAnswerNavLink) listenAnswerNavLink.remove();
   }
 
+  const phrasePracticeAnswerSection = document.getElementById('section-phrase-answer');
+  const phrasePracticeAnswerNavLink = document.querySelector('#section-menu a[href="#section-phrase-answer"]');
+  if (classData.phrasePracticeAnswer && Array.isArray(classData.phrasePracticeAnswer.items) && classData.phrasePracticeAnswer.items.length) {
+    document.getElementById('phrase-answer-instructions').textContent =
+      classData.phrasePracticeAnswer.instructions ||
+      'Read (and hear) what someone says to you, then think of your own answer before revealing the example.';
+    mountPhrasePractice(document.getElementById('phrase-answer-container'), classData.phrasePracticeAnswer);
+  } else {
+    if (phrasePracticeAnswerSection) phrasePracticeAnswerSection.remove();
+    if (phrasePracticeAnswerNavLink) phrasePracticeAnswerNavLink.remove();
+  }
+
+  const phrasePracticeStartSection = document.getElementById('section-phrase-start');
+  const phrasePracticeStartNavLink = document.querySelector('#section-menu a[href="#section-phrase-start"]');
+  if (classData.phrasePracticeStart && Array.isArray(classData.phrasePracticeStart.items) && classData.phrasePracticeStart.items.length) {
+    document.getElementById('phrase-start-instructions').textContent =
+      classData.phrasePracticeStart.instructions ||
+      'Read the English task and say it yourself in Spanish, then reveal the example line and the reply you might hear.';
+    mountPhrasePractice(document.getElementById('phrase-start-container'), classData.phrasePracticeStart);
+  } else {
+    if (phrasePracticeStartSection) phrasePracticeStartSection.remove();
+    if (phrasePracticeStartNavLink) phrasePracticeStartNavLink.remove();
+  }
+
   const dialoguesSection = document.getElementById('section-dialogues');
   const dialoguesNavLink = document.querySelector('#section-menu a[href="#section-dialogues"]');
   if (Array.isArray(classData.dialogues) && classData.dialogues.length) {

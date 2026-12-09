@@ -1,0 +1,1219 @@
+{
+  "id": "class-11",
+  "number": 11,
+  "title": "¡Todo junto!",
+  "theme": "New: muy/mucho, estoy for feelings, tengo hambre/sed/frío/calor, and talking about your job with soy. Then two ways to practice the course's 60 key situations: answer or react, and start the conversation yourself.",
+  "vocab": [
+    {
+      "es": "Mucho calor.",
+      "category": "Muy…",
+      "en": "very hot (calor/frío take mucho, not muy - never \"muy calor\")"
+    },
+    {
+      "es": "Mucho frío.",
+      "category": "Muy…",
+      "en": "very cold"
+    },
+    {
+      "es": "Muy bien.",
+      "category": "Muy…",
+      "en": "very good, very well"
+    },
+    {
+      "es": "Muy rico.",
+      "category": "Muy…",
+      "en": "very tasty"
+    },
+    {
+      "es": "Muy bonito.",
+      "category": "Muy…",
+      "en": "very pretty, very nice (changes to -a for feminine words: la casa es muy bonita)"
+    },
+    {
+      "es": "Muy caro.",
+      "category": "Muy…",
+      "en": "very expensive"
+    },
+    {
+      "es": "Muy barato.",
+      "category": "Muy…",
+      "en": "very cheap"
+    },
+    {
+      "es": "Muy grande.",
+      "category": "Muy…",
+      "en": "very big"
+    },
+    {
+      "es": "Muy interesante.",
+      "category": "Muy…",
+      "en": "very interesting"
+    },
+    {
+      "es": "Estoy bien.",
+      "category": "¿Qué tal? ¿Cómo estás?",
+      "en": "I'm fine. (feelings use estoy, not soy)"
+    },
+    {
+      "es": "Estoy mal.",
+      "category": "¿Qué tal? ¿Cómo estás?",
+      "en": "I'm not well."
+    },
+    {
+      "es": "cansado / cansada",
+      "category": "¿Qué tal? ¿Cómo estás?",
+      "en": "tired (man -o, woman -a)",
+      "youglish": "https://youglish.com/pronounce/cansado/spanish/es"
+    },
+    {
+      "es": "feliz",
+      "category": "¿Qué tal? ¿Cómo estás?",
+      "en": "happy (same word for a man or a woman)",
+      "youglish": "https://youglish.com/pronounce/feliz/spanish/es"
+    },
+    {
+      "es": "lleno / llena",
+      "category": "¿Qué tal? ¿Cómo estás?",
+      "en": "full (after eating)",
+      "youglish": "https://youglish.com/pronounce/lleno/spanish/es"
+    },
+    {
+      "es": "mareado / mareada",
+      "category": "¿Qué tal? ¿Cómo estás?",
+      "en": "dizzy, travel-sick",
+      "youglish": "https://youglish.com/pronounce/mareado/spanish/es"
+    },
+    {
+      "es": "listo / lista",
+      "category": "¿Qué tal? ¿Cómo estás?",
+      "en": "ready",
+      "youglish": "https://youglish.com/pronounce/listo/spanish/es"
+    },
+    {
+      "es": "de vacaciones",
+      "category": "¿Qué tal? ¿Cómo estás?",
+      "en": "on holiday"
+    },
+    {
+      "es": "jubilado / jubilada",
+      "category": "¿Qué tal? ¿Cómo estás?",
+      "en": "retired",
+      "youglish": "https://youglish.com/pronounce/jubilado/spanish/es"
+    },
+    {
+      "es": "Tengo hambre.",
+      "category": "Tengo…",
+      "en": "I'm hungry. (in Spanish you HAVE hunger, thirst, cold and heat)"
+    },
+    {
+      "es": "Tengo sed.",
+      "category": "Tengo…",
+      "en": "I'm thirsty."
+    },
+    {
+      "es": "Tengo frío.",
+      "category": "Tengo…",
+      "en": "I'm cold."
+    },
+    {
+      "es": "Tengo calor.",
+      "category": "Tengo…",
+      "en": "I'm hot."
+    },
+    {
+      "es": "¿En qué trabajas?",
+      "category": "¿En qué trabajas?",
+      "en": "What do you do (for work)?"
+    },
+    {
+      "es": "Soy ingeniero.",
+      "category": "¿En qué trabajas?",
+      "en": "I'm an engineer. (male - no 'un/una' before the job)"
+    },
+    {
+      "es": "Soy ingeniera.",
+      "category": "¿En qué trabajas?",
+      "en": "I'm an engineer. (female)"
+    },
+    {
+      "es": "¿Eres fontanero?",
+      "category": "¿En qué trabajas?",
+      "en": "Are you a plumber?"
+    },
+    {
+      "es": "Sí, soy fontanero.",
+      "category": "¿En qué trabajas?",
+      "en": "Yes, I'm a plumber."
+    },
+    {
+      "es": "No, no soy fontanero.",
+      "category": "¿En qué trabajas?",
+      "en": "No, I'm not a plumber."
+    },
+    {
+      "es": "agente inmobiliario / agente inmobiliaria",
+      "category": "¿En qué trabajas?",
+      "en": "estate agent (agente itself never changes - el agente/la agente; only inmobiliario/a changes)"
+    },
+    {
+      "es": "administrativo / administrativa",
+      "category": "¿En qué trabajas?",
+      "en": "office administrator"
+    },
+    {
+      "es": "biólogo / bióloga",
+      "category": "¿En qué trabajas?",
+      "en": "biologist"
+    },
+    {
+      "es": "fontanero / fontanera",
+      "category": "¿En qué trabajas?",
+      "en": "plumber"
+    },
+    {
+      "es": "recepcionista",
+      "category": "¿En qué trabajas?",
+      "en": "receptionist (same word for a man or a woman)"
+    },
+    {
+      "es": "ingeniero / ingeniera",
+      "category": "¿En qué trabajas?",
+      "en": "engineer"
+    },
+    {
+      "es": "enfermero / enfermera",
+      "category": "¿En qué trabajas?",
+      "en": "nurse"
+    },
+    {
+      "es": "podólogo / podóloga",
+      "category": "¿En qué trabajas?",
+      "en": "podiatrist"
+    },
+    {
+      "es": "contable",
+      "category": "¿En qué trabajas?",
+      "en": "accountant (same word for a man or a woman)"
+    },
+    {
+      "es": "dependiente / dependienta",
+      "category": "¿En qué trabajas?",
+      "en": "shop assistant"
+    },
+    {
+      "es": "profesor / profesora",
+      "category": "¿En qué trabajas?",
+      "en": "teacher"
+    }
+  ],
+  "phraseBank": [
+    "Hola",
+    "Adiós",
+    "Hasta luego",
+    "Gracias",
+    "Vale",
+    "Qué bien",
+    "Sí",
+    "No",
+    "Mucho calor.",
+    "Mucho frío.",
+    "Muy bien.",
+    "Muy rico.",
+    "Muy bonito.",
+    "Muy caro.",
+    "Muy barato.",
+    "Muy grande.",
+    "Muy interesante.",
+    "Estoy bien.",
+    "Estoy mal.",
+    "cansado",
+    "cansada",
+    "feliz",
+    "lleno",
+    "llena",
+    "mareado",
+    "mareada",
+    "listo",
+    "lista",
+    "de vacaciones",
+    "jubilado",
+    "jubilada",
+    "Tengo hambre.",
+    "Tengo sed.",
+    "Tengo frío.",
+    "Tengo calor.",
+    "¿En qué trabajas?",
+    "Soy ingeniero.",
+    "Soy ingeniera.",
+    "¿Eres fontanero?",
+    "Sí, soy fontanero.",
+    "No, no soy fontanero.",
+    "agente inmobiliario",
+    "agente inmobiliaria",
+    "administrativo",
+    "administrativa",
+    "biólogo",
+    "bióloga",
+    "fontanero",
+    "fontanera",
+    "recepcionista",
+    "ingeniero",
+    "ingeniera",
+    "enfermero",
+    "enfermera",
+    "podólogo",
+    "podóloga",
+    "contable",
+    "dependiente",
+    "dependienta",
+    "profesor",
+    "profesora",
+    "Dos cafés con leche, por favor.",
+    "Vale, son dos cincuenta.",
+    "Una mesa para cuatro, por favor.",
+    "Vale. ¿Tienes reserva?",
+    "Dos billetes para Girona, por favor.",
+    "¿Ida o ida y vuelta?",
+    "Perdona, ¿dónde está la farmacia?",
+    "Está a la derecha.",
+    "¿Cuánto cuesta el café?",
+    "Son veinte euros.",
+    "¿Tienes esto en azul?",
+    "Sí, aquí.",
+    "¿Dónde están los probadores?",
+    "A la izquierda.",
+    "Estoy lleno.",
+    "Estoy llena.",
+    "Vale. ¿Un café?",
+    "El café cuesta siete euros.",
+    "¡Muy caro!",
+    "Otra cerveza, por favor.",
+    "¡Vale! Dos euros.",
+    "Perdona, ¿me traes una servilleta?",
+    "Sí, ahora mismo.",
+    "¿A qué hora sale el tren?",
+    "A las diez y media.",
+    "Ida y vuelta, por favor.",
+    "Son cuarenta euros.",
+    "¿A qué hora abre el museo?",
+    "Abre a las diez.",
+    "Quería esto, por favor.",
+    "¿Tarjeta o efectivo?",
+    "¿Tienes esto en la talla M?",
+    "No, lo siento.",
+    "Estoy cansado.",
+    "Estoy cansada.",
+    "¿Vamos al hotel?",
+    "¡La cerveza cuesta un euro cincuenta!",
+    "¡Muy barato!",
+    "Agua sin gas, por favor.",
+    "¿Algo más?",
+    "Una copa de vino blanco, por favor.",
+    "Vale, son tres cincuenta.",
+    "Tengo una reserva.",
+    "Vale. ¿Cómo te llamas?",
+    "¿Tienes la carta en inglés?",
+    "Perdona, ¿dónde está el baño?",
+    "¿De qué vía sale el tren?",
+    "De la vía tres.",
+    "¿A qué hora cierra el museo?",
+    "Cierra a las ocho.",
+    "¿El museo está abierto ahora?",
+    "Sí, abre a las diez.",
+    "¿Cómo te llamas?",
+    "Me llamo…",
+    "¿De dónde eres?",
+    "Soy de Irlanda.",
+    "¿Tienes cambio?",
+    "¿Hablas inglés?",
+    "Hablo un poco de inglés.",
+    "¿Necesitas una bolsa?",
+    "No, gracias.",
+    "¿Vives aquí?",
+    "No, vivo en Irlanda.",
+    "¿Qué tal?",
+    "Muy bien, gracias.",
+    "Soy…",
+    "¿Tienes hijos?",
+    "Sí, tengo hijos.",
+    "No, no tengo hijos.",
+    "¿Te gustan las tapas?",
+    "Sí, me gustan mucho.",
+    "¿Te gusta Barcelona?",
+    "Sí, me gusta Barcelona.",
+    "¿Qué vas a hacer mañana?",
+    "Voy a la playa.",
+    "¿Trabajas los lunes?",
+    "No, no trabajo los lunes.",
+    "¿Hablas español?",
+    "Sí, un poco.",
+    "¿Tienes perro?",
+    "Sí, tengo un perro.",
+    "¿Tienes coche?",
+    "No, no tengo coche.",
+    "¿Dónde vives?",
+    "Vivo en Clonmel.",
+    "¿Te gusta caminar?",
+    "Sí, me gusta caminar.",
+    "¿Te gusta el vino tinto o blanco?",
+    "Me gusta el vino tinto.",
+    "¿Comes marisco?",
+    "No, no como marisco.",
+    "¿Bebes café por la mañana?",
+    "Sí, bebo café por la mañana.",
+    "¿Qué vas a hacer el fin de semana?",
+    "Voy a la montaña.",
+    "¿Viajas mucho?",
+    "Sí, viajo mucho.",
+    "¿Necesitas vacaciones?",
+    "¡Sí, necesito vacaciones!",
+    "¿De qué color es tu coche?",
+    "Es rojo.",
+    "¿Te gustan los museos?",
+    "¿Vamos al bar el viernes?",
+    "¡Vale! ¡Qué bien!",
+    "¿Tienes hermanos?",
+    "Sí, tengo una hermana.",
+    "¿Trabajas mañana?",
+    "No, mañana no trabajo.",
+    "Una Coca-Cola, por favor.",
+    "Vale, son dos euros.",
+    "Un zumo de naranja, por favor.",
+    "Vale, son tres euros.",
+    "¿Te gusta el fútbol?",
+    "Sí, me gusta el fútbol.",
+    "¿Tienes gato?",
+    "No, no tengo gato.",
+    "¿Te gusta viajar?",
+    "Sí, me gusta mucho viajar."
+  ],
+  "quiz": [
+    {
+      "question": "How do you say 'very hot'?",
+      "choices": [
+        "Mucho calor.",
+        "Muy calor.",
+        "Mucho caliente.",
+        "Muy caliente."
+      ],
+      "answer": "Mucho calor."
+    },
+    {
+      "question": "How do you say 'very cold'?",
+      "choices": [
+        "Mucho frío.",
+        "Muy frío.",
+        "Mucho frío.",
+        "Muy fría."
+      ],
+      "answer": "Mucho frío."
+    },
+    {
+      "question": "Why don't calor and frío use 'muy'?",
+      "choices": [
+        "They always take mucho, never muy",
+        "They are verbs",
+        "They are plural",
+        "There is no reason"
+      ],
+      "answer": "They always take mucho, never muy"
+    },
+    {
+      "question": "How do you say 'very good/well'?",
+      "choices": [
+        "Muy bien.",
+        "Mucho bien.",
+        "Muy bueno.",
+        "Bien mucho."
+      ],
+      "answer": "Muy bien."
+    },
+    {
+      "question": "How does a man say 'I'm tired'?",
+      "choices": [
+        "Estoy cansado.",
+        "Estoy cansada.",
+        "Soy cansado.",
+        "Tengo cansado."
+      ],
+      "answer": "Estoy cansado."
+    },
+    {
+      "question": "How does a woman say 'I'm tired'?",
+      "choices": [
+        "Estoy cansada.",
+        "Estoy cansado.",
+        "Soy cansada.",
+        "Tengo cansada."
+      ],
+      "answer": "Estoy cansada."
+    },
+    {
+      "question": "Why 'estoy' and not 'soy' for feelings?",
+      "choices": [
+        "Feelings use estar (estoy), not ser (soy)",
+        "They mean the same thing",
+        "soy is only for jobs",
+        "estoy is only for weather"
+      ],
+      "answer": "Feelings use estar (estoy), not ser (soy)"
+    },
+    {
+      "question": "How do you say 'I'm hungry'?",
+      "choices": [
+        "Tengo hambre.",
+        "Estoy hambre.",
+        "Soy hambre.",
+        "Tengo hambriento."
+      ],
+      "answer": "Tengo hambre."
+    },
+    {
+      "question": "How do you say 'I'm thirsty'?",
+      "choices": [
+        "Tengo sed.",
+        "Estoy sed.",
+        "Soy sed.",
+        "Tengo sediento."
+      ],
+      "answer": "Tengo sed."
+    },
+    {
+      "question": "In Spanish, hunger, thirst, cold and heat (as feelings) are something you...?",
+      "choices": [
+        "Have (tener)",
+        "Are (ser)",
+        "Feel (sentir)",
+        "Do (hacer)"
+      ],
+      "answer": "Have (tener)"
+    },
+    {
+      "question": "How do you ask 'What do you do (for work)?'?",
+      "choices": [
+        "¿En qué trabajas?",
+        "¿Qué eres trabajo?",
+        "¿Cuál es tu trabajas?",
+        "¿Dónde trabajas tu?"
+      ],
+      "answer": "¿En qué trabajas?"
+    },
+    {
+      "question": "How does a man say 'I'm an engineer'?",
+      "choices": [
+        "Soy ingeniero.",
+        "Soy un ingeniero.",
+        "Tengo ingeniero.",
+        "Estoy ingeniero."
+      ],
+      "answer": "Soy ingeniero."
+    },
+    {
+      "question": "Which job word stays exactly the same for a man or a woman?",
+      "choices": [
+        "agente",
+        "fontanero",
+        "enfermero",
+        "profesor"
+      ],
+      "answer": "agente"
+    },
+    {
+      "question": "What changes in 'agente inmobiliario/inmobiliaria'?",
+      "choices": [
+        "Only inmobiliario/a - agente itself never changes",
+        "Only agente changes",
+        "Both words change",
+        "Neither word changes"
+      ],
+      "answer": "Only inmobiliario/a - agente itself never changes"
+    },
+    {
+      "question": "'La casa es muy bonita.' - why 'bonita' and not 'bonito'?",
+      "choices": [
+        "bonito changes to -a for feminine words",
+        "casa is plural",
+        "bonita is more polite",
+        "There is no reason"
+      ],
+      "answer": "bonito changes to -a for feminine words"
+    },
+    {
+      "question": "How do you say 'very expensive'?",
+      "choices": [
+        "Muy caro.",
+        "Mucho caro.",
+        "Muy cara.",
+        "Caro mucho."
+      ],
+      "answer": "Muy caro."
+    },
+    {
+      "question": "How do you say 'very cheap'?",
+      "choices": [
+        "Muy barato.",
+        "Mucho barato.",
+        "Muy barata.",
+        "Barato mucho."
+      ],
+      "answer": "Muy barato."
+    },
+    {
+      "question": "What does 'Soy jubilado.' mean?",
+      "choices": [
+        "I'm retired.",
+        "I'm tired.",
+        "I'm on holiday.",
+        "I'm ready."
+      ],
+      "answer": "I'm retired."
+    },
+    {
+      "question": "How does a man say 'I'm full' (after eating)?",
+      "choices": [
+        "Estoy lleno.",
+        "Estoy llena.",
+        "Tengo lleno.",
+        "Soy lleno."
+      ],
+      "answer": "Estoy lleno."
+    },
+    {
+      "question": "How does a woman say 'ready'?",
+      "choices": [
+        "lista",
+        "listo",
+        "listas",
+        "listos"
+      ],
+      "answer": "lista"
+    }
+  ],
+  "phrasePracticeAnswer": {
+    "instructions": "Read (and hear) what someone says to you, plus an English hint. Think of your own answer first, then tap \"Show answer\" to check an example.",
+    "defaultNote": "There can be other correct answers.",
+    "items": [
+      {
+        "promptEs": "Dos cafés con leche, por favor.",
+        "hintEn": "Answer: OK, it's €2.50.",
+        "answerEs": "Vale, son dos cincuenta."
+      },
+      {
+        "promptEs": "Una mesa para cuatro, por favor.",
+        "hintEn": "Answer: OK, do you have a reservation?",
+        "answerEs": "Vale. ¿Tienes reserva?"
+      },
+      {
+        "promptEs": "Dos billetes para Girona, por favor.",
+        "hintEn": "Ask: one way or return?",
+        "answerEs": "¿Ida o ida y vuelta?"
+      },
+      {
+        "promptEs": "Perdona, ¿dónde está la farmacia?",
+        "hintEn": "Answer: it's on the right.",
+        "answerEs": "Está a la derecha."
+      },
+      {
+        "promptEs": "¿Cuánto cuesta el café?",
+        "hintEn": "Answer: it's €20.",
+        "answerEs": "Son veinte euros."
+      },
+      {
+        "promptEs": "¿Tienes esto en azul?",
+        "hintEn": "Answer: yes, here.",
+        "answerEs": "Sí, aquí."
+      },
+      {
+        "promptEs": "¿Dónde están los probadores?",
+        "hintEn": "Answer: on the left.",
+        "answerEs": "A la izquierda."
+      },
+      {
+        "promptEs": "Estoy lleno. / Estoy llena.",
+        "hintEn": "Answer: OK. A coffee?",
+        "answerEs": "Vale. ¿Un café?"
+      },
+      {
+        "promptEs": "El café cuesta siete euros.",
+        "hintEn": "Answer: very expensive!",
+        "answerEs": "¡Muy caro!"
+      },
+      {
+        "promptEs": "Otra cerveza, por favor.",
+        "hintEn": "Answer: OK! It's €2.",
+        "answerEs": "¡Vale! Dos euros."
+      },
+      {
+        "promptEs": "Perdona, ¿me traes una servilleta?",
+        "hintEn": "Answer: yes, right away.",
+        "answerEs": "Sí, ahora mismo."
+      },
+      {
+        "promptEs": "¿A qué hora sale el tren?",
+        "hintEn": "Answer: at 10:30.",
+        "answerEs": "A las diez y media."
+      },
+      {
+        "promptEs": "Ida y vuelta, por favor.",
+        "hintEn": "Answer: it's €40.",
+        "answerEs": "Son cuarenta euros."
+      },
+      {
+        "promptEs": "¿A qué hora abre el museo?",
+        "hintEn": "Answer: it opens at 10.",
+        "answerEs": "Abre a las diez."
+      },
+      {
+        "promptEs": "Quería esto, por favor.",
+        "hintEn": "Ask: card or cash?",
+        "answerEs": "¿Tarjeta o efectivo?"
+      },
+      {
+        "promptEs": "¿Tienes esto en la talla M?",
+        "hintEn": "Answer: no, sorry.",
+        "answerEs": "No, lo siento."
+      },
+      {
+        "promptEs": "Estoy cansado. / Estoy cansada.",
+        "hintEn": "Answer: shall we go to the hotel?",
+        "answerEs": "¿Vamos al hotel?"
+      },
+      {
+        "promptEs": "¡La cerveza cuesta un euro cincuenta!",
+        "hintEn": "Answer: very cheap!",
+        "answerEs": "¡Muy barato!"
+      },
+      {
+        "promptEs": "Agua sin gas, por favor.",
+        "hintEn": "Ask: anything else?",
+        "answerEs": "¿Algo más?"
+      },
+      {
+        "promptEs": "Una copa de vino blanco, por favor.",
+        "hintEn": "Answer: OK, it's €3.50.",
+        "answerEs": "Vale, son tres cincuenta."
+      },
+      {
+        "promptEs": "Tengo una reserva.",
+        "hintEn": "Answer: OK, what is your name?",
+        "answerEs": "Vale. ¿Cómo te llamas?"
+      },
+      {
+        "promptEs": "¿Tienes la carta en inglés?",
+        "hintEn": "Answer: yes, here.",
+        "answerEs": "Sí, aquí."
+      },
+      {
+        "promptEs": "Perdona, ¿dónde está el baño?",
+        "hintEn": "Answer: on the left.",
+        "answerEs": "A la izquierda."
+      },
+      {
+        "promptEs": "¿De qué vía sale el tren?",
+        "hintEn": "Answer: from platform 3.",
+        "answerEs": "De la vía tres."
+      },
+      {
+        "promptEs": "¿A qué hora cierra el museo?",
+        "hintEn": "Answer: it closes at 8.",
+        "answerEs": "Cierra a las ocho."
+      },
+      {
+        "promptEs": "¿El museo está abierto ahora?",
+        "hintEn": "Answer: yes, it opens at 10.",
+        "answerEs": "Sí, abre a las diez."
+      },
+      {
+        "promptEs": "¿Cómo te llamas?",
+        "hintEn": "Answer: say your name.",
+        "answerEs": "Me llamo…",
+        "note": "Say your own name / job."
+      },
+      {
+        "promptEs": "¿De dónde eres?",
+        "hintEn": "Answer: you're from Ireland.",
+        "answerEs": "Soy de Irlanda."
+      },
+      {
+        "promptEs": "¿Tienes cambio?",
+        "hintEn": "Answer: no, sorry.",
+        "answerEs": "No, lo siento."
+      },
+      {
+        "promptEs": "¿Hablas inglés?",
+        "hintEn": "Answer: I speak a little English.",
+        "answerEs": "Hablo un poco de inglés."
+      },
+      {
+        "promptEs": "¿Necesitas una bolsa?",
+        "hintEn": "Answer: no, thank you.",
+        "answerEs": "No, gracias."
+      },
+      {
+        "promptEs": "¿Vives aquí?",
+        "hintEn": "Answer: no, I live in Ireland.",
+        "answerEs": "No, vivo en Irlanda."
+      },
+      {
+        "promptEs": "¿Qué tal?",
+        "hintEn": "Answer: very well, thank you.",
+        "answerEs": "Muy bien, gracias."
+      },
+      {
+        "promptEs": "¿En qué trabajas?",
+        "hintEn": "Answer: say your job.",
+        "answerEs": "Soy…",
+        "note": "Say your own name / job."
+      },
+      {
+        "promptEs": "¿Tienes hijos?",
+        "hintEn": "Answer about yourself.",
+        "answerEs": "Sí, tengo hijos. / No, no tengo hijos."
+      },
+      {
+        "promptEs": "¿Te gustan las tapas?",
+        "hintEn": "Answer: yes, I like them a lot.",
+        "answerEs": "Sí, me gustan mucho."
+      },
+      {
+        "promptEs": "¿Te gusta Barcelona?",
+        "hintEn": "Answer: yes, I like Barcelona.",
+        "answerEs": "Sí, me gusta Barcelona."
+      },
+      {
+        "promptEs": "¿Qué vas a hacer mañana?",
+        "hintEn": "Answer: I'm going to the beach.",
+        "answerEs": "Voy a la playa."
+      },
+      {
+        "promptEs": "¿Trabajas los lunes?",
+        "hintEn": "Answer: no, I don't work on Mondays.",
+        "answerEs": "No, no trabajo los lunes."
+      },
+      {
+        "promptEs": "¿Hablas español?",
+        "hintEn": "Answer: yes, a little.",
+        "answerEs": "Sí, un poco."
+      },
+      {
+        "promptEs": "¿Tienes perro?",
+        "hintEn": "Answer: yes, I have a dog.",
+        "answerEs": "Sí, tengo un perro."
+      },
+      {
+        "promptEs": "¿Tienes coche?",
+        "hintEn": "Answer: no, I don't have a car.",
+        "answerEs": "No, no tengo coche."
+      },
+      {
+        "promptEs": "¿Dónde vives?",
+        "hintEn": "Answer: I live in Clonmel.",
+        "answerEs": "Vivo en Clonmel."
+      },
+      {
+        "promptEs": "¿Te gusta caminar?",
+        "hintEn": "Answer: yes, I like walking.",
+        "answerEs": "Sí, me gusta caminar."
+      },
+      {
+        "promptEs": "¿Te gusta el vino tinto o blanco?",
+        "hintEn": "Answer: I like red wine.",
+        "answerEs": "Me gusta el vino tinto."
+      },
+      {
+        "promptEs": "¿Comes marisco?",
+        "hintEn": "Answer: no, I don't eat seafood.",
+        "answerEs": "No, no como marisco."
+      },
+      {
+        "promptEs": "¿Bebes café por la mañana?",
+        "hintEn": "Answer: yes, I drink coffee in the morning.",
+        "answerEs": "Sí, bebo café por la mañana."
+      },
+      {
+        "promptEs": "¿Qué vas a hacer el fin de semana?",
+        "hintEn": "Answer: I'm going to the mountains.",
+        "answerEs": "Voy a la montaña."
+      },
+      {
+        "promptEs": "¿Viajas mucho?",
+        "hintEn": "Answer: yes, I travel a lot.",
+        "answerEs": "Sí, viajo mucho."
+      },
+      {
+        "promptEs": "¿Necesitas vacaciones?",
+        "hintEn": "Answer: yes, I need a holiday!",
+        "answerEs": "¡Sí, necesito vacaciones!"
+      },
+      {
+        "promptEs": "¿De qué color es tu coche?",
+        "hintEn": "Answer: it's red.",
+        "answerEs": "Es rojo."
+      },
+      {
+        "promptEs": "¿Te gustan los museos?",
+        "hintEn": "Answer: yes, I like them a lot.",
+        "answerEs": "Sí, me gustan mucho."
+      },
+      {
+        "promptEs": "¿Vamos al bar el viernes?",
+        "hintEn": "Answer: OK! Great!",
+        "answerEs": "¡Vale! ¡Qué bien!"
+      },
+      {
+        "promptEs": "¿Tienes hermanos?",
+        "hintEn": "Answer: yes, I have a sister.",
+        "answerEs": "Sí, tengo una hermana."
+      },
+      {
+        "promptEs": "¿Trabajas mañana?",
+        "hintEn": "Answer: no, I'm not working tomorrow.",
+        "answerEs": "No, mañana no trabajo."
+      },
+      {
+        "promptEs": "Una Coca-Cola, por favor.",
+        "hintEn": "Answer: OK, it's €2.",
+        "answerEs": "Vale, son dos euros."
+      },
+      {
+        "promptEs": "Un zumo de naranja, por favor.",
+        "hintEn": "Answer: OK, it's €3.",
+        "answerEs": "Vale, son tres euros."
+      },
+      {
+        "promptEs": "¿Te gusta el fútbol?",
+        "hintEn": "Answer: yes, I like football.",
+        "answerEs": "Sí, me gusta el fútbol."
+      },
+      {
+        "promptEs": "¿Tienes gato?",
+        "hintEn": "Answer: no, I don't have a cat.",
+        "answerEs": "No, no tengo gato."
+      },
+      {
+        "promptEs": "¿Te gusta viajar?",
+        "hintEn": "Answer: yes, I like travelling a lot.",
+        "answerEs": "Sí, me gusta mucho viajar."
+      }
+    ]
+  },
+  "phrasePracticeStart": {
+    "instructions": "Read the English task and say it yourself in Spanish, then tap \"Show answer\" to reveal the example line - and the reply you might hear back.",
+    "defaultNote": "There can be other correct answers.",
+    "items": [
+      {
+        "promptEn": "Ask for two coffees with milk.",
+        "answerEs": "Dos cafés con leche, por favor.",
+        "replyEs": "Vale, son dos cincuenta."
+      },
+      {
+        "promptEn": "Ask for a table for four.",
+        "answerEs": "Una mesa para cuatro, por favor.",
+        "replyEs": "Vale. ¿Tienes reserva?"
+      },
+      {
+        "promptEn": "Ask for two tickets to Girona.",
+        "answerEs": "Dos billetes para Girona, por favor.",
+        "replyEs": "¿Ida o ida y vuelta?"
+      },
+      {
+        "promptEn": "Ask: where is the pharmacy?",
+        "answerEs": "Perdona, ¿dónde está la farmacia?",
+        "replyEs": "Está a la derecha."
+      },
+      {
+        "promptEn": "Ask: how much is the coffee?",
+        "answerEs": "¿Cuánto cuesta el café?",
+        "replyEs": "Son veinte euros."
+      },
+      {
+        "promptEn": "Ask: do you have it in blue?",
+        "answerEs": "¿Tienes esto en azul?",
+        "replyEs": "Sí, aquí."
+      },
+      {
+        "promptEn": "Ask: where are the fitting rooms?",
+        "answerEs": "¿Dónde están los probadores?",
+        "replyEs": "A la izquierda."
+      },
+      {
+        "promptEn": "Say you're full.",
+        "answerEs": "Estoy lleno. / Estoy llena.",
+        "replyEs": "Vale. ¿Un café?"
+      },
+      {
+        "promptEn": "Say the coffee costs €7.",
+        "answerEs": "El café cuesta siete euros.",
+        "replyEs": "¡Muy caro!"
+      },
+      {
+        "promptEn": "Ask for another beer.",
+        "answerEs": "Otra cerveza, por favor.",
+        "replyEs": "¡Vale! Dos euros."
+      },
+      {
+        "promptEn": "Ask for a napkin.",
+        "answerEs": "Perdona, ¿me traes una servilleta?",
+        "replyEs": "Sí, ahora mismo."
+      },
+      {
+        "promptEn": "Ask: what time does the train leave?",
+        "answerEs": "¿A qué hora sale el tren?",
+        "replyEs": "A las diez y media."
+      },
+      {
+        "promptEn": "Ask for a return ticket.",
+        "answerEs": "Ida y vuelta, por favor.",
+        "replyEs": "Son cuarenta euros."
+      },
+      {
+        "promptEn": "Ask: what time does the museum open?",
+        "answerEs": "¿A qué hora abre el museo?",
+        "replyEs": "Abre a las diez."
+      },
+      {
+        "promptEn": "Point and say you'd like this one.",
+        "answerEs": "Quería esto, por favor.",
+        "replyEs": "¿Tarjeta o efectivo?"
+      },
+      {
+        "promptEn": "Ask: do you have it in size M?",
+        "answerEs": "¿Tienes esto en la talla M?",
+        "replyEs": "No, lo siento."
+      },
+      {
+        "promptEn": "Say you're tired.",
+        "answerEs": "Estoy cansado. / Estoy cansada.",
+        "replyEs": "¿Vamos al hotel?"
+      },
+      {
+        "promptEn": "Say: a beer costs €1.50!",
+        "answerEs": "¡La cerveza cuesta un euro cincuenta!",
+        "replyEs": "¡Muy barato!"
+      },
+      {
+        "promptEn": "Ask for still water.",
+        "answerEs": "Agua sin gas, por favor.",
+        "replyEs": "¿Algo más?"
+      },
+      {
+        "promptEn": "Ask for a glass of white wine.",
+        "answerEs": "Una copa de vino blanco, por favor.",
+        "replyEs": "Vale, son tres cincuenta."
+      },
+      {
+        "promptEn": "Say you have a reservation.",
+        "answerEs": "Tengo una reserva.",
+        "replyEs": "Vale. ¿Cómo te llamas?"
+      },
+      {
+        "promptEn": "Ask: do you have the menu in English?",
+        "answerEs": "¿Tienes la carta en inglés?",
+        "replyEs": "Sí, aquí."
+      },
+      {
+        "promptEn": "Ask: where is the toilet?",
+        "answerEs": "Perdona, ¿dónde está el baño?",
+        "replyEs": "A la izquierda."
+      },
+      {
+        "promptEn": "Ask: which platform does the train leave from?",
+        "answerEs": "¿De qué vía sale el tren?",
+        "replyEs": "De la vía tres."
+      },
+      {
+        "promptEn": "Ask: what time does the museum close?",
+        "answerEs": "¿A qué hora cierra el museo?",
+        "replyEs": "Cierra a las ocho."
+      },
+      {
+        "promptEn": "Ask: is the museum open now?",
+        "answerEs": "¿El museo está abierto ahora?",
+        "replyEs": "Sí, abre a las diez."
+      },
+      {
+        "promptEn": "Ask: what's your name?",
+        "answerEs": "¿Cómo te llamas?",
+        "replyEs": "Me llamo…",
+        "note": "Say your own name / job."
+      },
+      {
+        "promptEn": "Ask: where are you from?",
+        "answerEs": "¿De dónde eres?",
+        "replyEs": "Soy de Irlanda."
+      },
+      {
+        "promptEn": "Ask: do you have change?",
+        "answerEs": "¿Tienes cambio?",
+        "replyEs": "No, lo siento."
+      },
+      {
+        "promptEn": "Ask: do you speak English?",
+        "answerEs": "¿Hablas inglés?",
+        "replyEs": "Hablo un poco de inglés."
+      },
+      {
+        "promptEn": "You work in a shop. Ask: do you need a bag?",
+        "answerEs": "¿Necesitas una bolsa?",
+        "replyEs": "No, gracias."
+      },
+      {
+        "promptEn": "Ask: do you live here?",
+        "answerEs": "¿Vives aquí?",
+        "replyEs": "No, vivo en Irlanda."
+      },
+      {
+        "promptEn": "Ask: how are you?",
+        "answerEs": "¿Qué tal?",
+        "replyEs": "Muy bien, gracias."
+      },
+      {
+        "promptEn": "Ask: what do you do? (your job)",
+        "answerEs": "¿En qué trabajas?",
+        "replyEs": "Soy…",
+        "note": "Say your own name / job."
+      },
+      {
+        "promptEn": "Ask: do you have kids?",
+        "answerEs": "¿Tienes hijos?",
+        "replyEs": "Sí, tengo hijos. / No, no tengo hijos."
+      },
+      {
+        "promptEn": "Ask: do you like tapas?",
+        "answerEs": "¿Te gustan las tapas?",
+        "replyEs": "Sí, me gustan mucho."
+      },
+      {
+        "promptEn": "Ask: do you like Barcelona?",
+        "answerEs": "¿Te gusta Barcelona?",
+        "replyEs": "Sí, me gusta Barcelona."
+      },
+      {
+        "promptEn": "Ask: what are you going to do tomorrow?",
+        "answerEs": "¿Qué vas a hacer mañana?",
+        "replyEs": "Voy a la playa."
+      },
+      {
+        "promptEn": "Ask: do you work on Mondays?",
+        "answerEs": "¿Trabajas los lunes?",
+        "replyEs": "No, no trabajo los lunes."
+      },
+      {
+        "promptEn": "Ask: do you speak Spanish?",
+        "answerEs": "¿Hablas español?",
+        "replyEs": "Sí, un poco."
+      },
+      {
+        "promptEn": "Ask: do you have a dog?",
+        "answerEs": "¿Tienes perro?",
+        "replyEs": "Sí, tengo un perro."
+      },
+      {
+        "promptEn": "Ask: do you have a car?",
+        "answerEs": "¿Tienes coche?",
+        "replyEs": "No, no tengo coche."
+      },
+      {
+        "promptEn": "Ask: where do you live?",
+        "answerEs": "¿Dónde vives?",
+        "replyEs": "Vivo en Clonmel."
+      },
+      {
+        "promptEn": "Ask: do you like walking?",
+        "answerEs": "¿Te gusta caminar?",
+        "replyEs": "Sí, me gusta caminar."
+      },
+      {
+        "promptEn": "Ask: do you like red wine or white wine?",
+        "answerEs": "¿Te gusta el vino tinto o blanco?",
+        "replyEs": "Me gusta el vino tinto."
+      },
+      {
+        "promptEn": "Ask: do you eat seafood?",
+        "answerEs": "¿Comes marisco?",
+        "replyEs": "No, no como marisco."
+      },
+      {
+        "promptEn": "Ask: do you drink coffee in the morning?",
+        "answerEs": "¿Bebes café por la mañana?",
+        "replyEs": "Sí, bebo café por la mañana."
+      },
+      {
+        "promptEn": "Ask: what are you going to do at the weekend?",
+        "answerEs": "¿Qué vas a hacer el fin de semana?",
+        "replyEs": "Voy a la montaña."
+      },
+      {
+        "promptEn": "Ask: do you travel a lot?",
+        "answerEs": "¿Viajas mucho?",
+        "replyEs": "Sí, viajo mucho."
+      },
+      {
+        "promptEn": "Ask: do you need a holiday?",
+        "answerEs": "¿Necesitas vacaciones?",
+        "replyEs": "¡Sí, necesito vacaciones!"
+      },
+      {
+        "promptEn": "Ask: what colour is your car?",
+        "answerEs": "¿De qué color es tu coche?",
+        "replyEs": "Es rojo."
+      },
+      {
+        "promptEn": "Ask: do you like museums?",
+        "answerEs": "¿Te gustan los museos?",
+        "replyEs": "Sí, me gustan mucho."
+      },
+      {
+        "promptEn": "Invite your partner to the bar on Friday.",
+        "answerEs": "¿Vamos al bar el viernes?",
+        "replyEs": "¡Vale! ¡Qué bien!"
+      },
+      {
+        "promptEn": "Ask: do you have brothers or sisters?",
+        "answerEs": "¿Tienes hermanos?",
+        "replyEs": "Sí, tengo una hermana."
+      },
+      {
+        "promptEn": "Ask: are you working tomorrow?",
+        "answerEs": "¿Trabajas mañana?",
+        "replyEs": "No, mañana no trabajo."
+      },
+      {
+        "promptEn": "Ask for a Coca-Cola.",
+        "answerEs": "Una Coca-Cola, por favor.",
+        "replyEs": "Vale, son dos euros."
+      },
+      {
+        "promptEn": "Ask for an orange juice.",
+        "answerEs": "Un zumo de naranja, por favor.",
+        "replyEs": "Vale, son tres euros."
+      },
+      {
+        "promptEn": "Ask: do you like football?",
+        "answerEs": "¿Te gusta el fútbol?",
+        "replyEs": "Sí, me gusta el fútbol."
+      },
+      {
+        "promptEn": "Ask: do you have a cat?",
+        "answerEs": "¿Tienes gato?",
+        "replyEs": "No, no tengo gato."
+      },
+      {
+        "promptEn": "Ask: do you like travelling?",
+        "answerEs": "¿Te gusta viajar?",
+        "replyEs": "Sí, me gusta mucho viajar."
+      }
+    ]
+  },
+  "speakingPractice": {
+    "scenario": "You are a friendly conversation partner. By default, make small talk with the student using questions from Part 2 (how they feel, their job, food/drink, home life, plans) and react with muy/¡Qué…! where it fits. If the student says they'd rather practice a situation instead (waiter, shop assistant, or station), let them start - as in Part 2B - and you answer like the example replies.",
+    "goalOrder": [
+      "Default mode - small talk: ask things like '¿Qué tal?', '¿En qué trabajas?', '¿Tienes hambre?', '¿Tienes sed?', '¿Te gusta viajar?' - mix in topics from across the course (family, pets, car, food, plans, days)",
+      "React naturally with muy + an adjective, or an exclamation like '¡Qué bien!', when it fits what the student says",
+      "If the student wants to practice a situation instead (ordering at a café/restaurant, in a shop, at the station), let them start the exchange (e.g. 'Dos cafés con leche, por favor.') and answer the way the example replies do in Part 2 - stay consistent with those facts",
+      "Gently correct these mistakes in-character, then continue - don't lecture: 'soy cansado'/'soy lleno' instead of 'estoy cansado'/'estoy lleno'; 'muy calor'/'muy frío' instead of 'mucho calor'/'mucho frío'; 'estoy hambre'/'soy hambre' instead of 'tengo hambre'; 'soy un profesor' instead of 'soy profesor'; a man saying 'cansada'/'llena'/'jubilada' or a woman saying 'cansado'/'lleno'/'jubilado' - use the right ending; 'agenta' instead of 'agente' (la agente inmobiliaria)",
+      "Keep every reply short (1-2 sentences), in Spain Spanish, tú form"
+    ],
+    "openingLine": "¡Hola! ¿Qué tal?"
+  }
+}
