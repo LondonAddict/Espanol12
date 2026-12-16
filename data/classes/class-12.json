@@ -1,0 +1,526 @@
+{
+  "id": "class-12",
+  "number": 12,
+  "title": "Navidad: tapas y pinchos",
+  "theme": "A Christmas tasting class: taste Spanish tapas and pinchos, say what you like, guess which dish is which, and finish by hitting the Caga tió, a Catalan Christmas log that \"gives\" sweets.",
+  "vocab": [
+    {
+      "es": "el pan con tomate",
+      "category": "El menú",
+      "en": "bread with tomato (Cataluña)"
+    },
+    {
+      "es": "el pan de cristal",
+      "category": "El menú",
+      "en": "\"glass bread\" (very thin crust, almost no crumb)"
+    },
+    {
+      "es": "la gilda",
+      "category": "El menú",
+      "en": "gilda (olive, anchovy and chilli on a stick; Basque; picante)"
+    },
+    {
+      "es": "el pincho / pintxo",
+      "category": "El menú",
+      "en": "pincho (small bar snack, often on bread or a stick)"
+    },
+    {
+      "es": "el pincho de cangrejo",
+      "category": "El menú",
+      "en": "crab salad pincho"
+    },
+    {
+      "es": "el tartar de fuet",
+      "category": "El menú",
+      "en": "fuet tartare (fuet = thin dry sausage from Cataluña)"
+    },
+    {
+      "es": "la ensaladilla rusa",
+      "category": "El menú",
+      "en": "Russian salad (typical tapa in Spain; Olivier salad in Russia)"
+    },
+    {
+      "es": "el jamón serrano",
+      "category": "El menú",
+      "en": "serrano ham (white pig)"
+    },
+    {
+      "es": "el jamón ibérico",
+      "category": "El menú",
+      "en": "Iberian ham (black Iberian pig)",
+      "youglish": "https://youglish.com/pronounce/jamón_ibérico/spanish/es"
+    },
+    {
+      "es": "el melón",
+      "category": "El menú",
+      "en": "melon"
+    },
+    {
+      "es": "el turrón",
+      "category": "El menú",
+      "en": "turrón (Christmas bar of almonds, honey and sugar)",
+      "youglish": "https://youglish.com/pronounce/turrón/spanish/es"
+    },
+    {
+      "es": "el polvorón",
+      "category": "El menú",
+      "en": "polvorón (crumbly shortbread; from polvo, dust)",
+      "youglish": "https://youglish.com/pronounce/polvorón/spanish/es"
+    },
+    {
+      "es": "el alfajor",
+      "category": "El menú",
+      "en": "alfajor (Andalusian roll of almonds, honey and spices)"
+    },
+    {
+      "es": "el Caga tió",
+      "category": "El menú",
+      "en": "Caga tió (Catalan Christmas log that \"gives\" sweets)"
+    },
+    {
+      "es": "el pan",
+      "category": "Los ingredientes",
+      "en": "bread"
+    },
+    {
+      "es": "el tomate",
+      "category": "Los ingredientes",
+      "en": "tomato"
+    },
+    {
+      "es": "el ajo",
+      "category": "Los ingredientes",
+      "en": "garlic"
+    },
+    {
+      "es": "el aceite de oliva",
+      "category": "Los ingredientes",
+      "en": "olive oil"
+    },
+    {
+      "es": "la sal",
+      "category": "Los ingredientes",
+      "en": "salt"
+    },
+    {
+      "es": "la aceituna",
+      "category": "Los ingredientes",
+      "en": "olive"
+    },
+    {
+      "es": "la anchoa",
+      "category": "Los ingredientes",
+      "en": "anchovy"
+    },
+    {
+      "es": "la guindilla",
+      "category": "Los ingredientes",
+      "en": "chilli"
+    },
+    {
+      "es": "la lechuga",
+      "category": "Los ingredientes",
+      "en": "lettuce"
+    },
+    {
+      "es": "los palitos de cangrejo",
+      "category": "Los ingredientes",
+      "en": "crab sticks"
+    },
+    {
+      "es": "el huevo",
+      "category": "Los ingredientes",
+      "en": "egg"
+    },
+    {
+      "es": "la mayonesa",
+      "category": "Los ingredientes",
+      "en": "mayonnaise"
+    },
+    {
+      "es": "las gambas",
+      "category": "Los ingredientes",
+      "en": "prawns"
+    },
+    {
+      "es": "la cebolla",
+      "category": "Los ingredientes",
+      "en": "onion"
+    },
+    {
+      "es": "los pepinillos",
+      "category": "Los ingredientes",
+      "en": "gherkins"
+    },
+    {
+      "es": "la mostaza",
+      "category": "Los ingredientes",
+      "en": "mustard"
+    },
+    {
+      "es": "el queso",
+      "category": "Los ingredientes",
+      "en": "cheese"
+    },
+    {
+      "es": "la manzana",
+      "category": "Los ingredientes",
+      "en": "apple"
+    },
+    {
+      "es": "la patata",
+      "category": "Los ingredientes",
+      "en": "potato"
+    },
+    {
+      "es": "la zanahoria",
+      "category": "Los ingredientes",
+      "en": "carrot"
+    },
+    {
+      "es": "el atún",
+      "category": "Los ingredientes",
+      "en": "tuna"
+    },
+    {
+      "es": "los guisantes",
+      "category": "Los ingredientes",
+      "en": "peas"
+    }
+  ],
+  "passiveVocab": [
+    {
+      "es": "¡Buen provecho!",
+      "category": "En la mesa",
+      "en": "Enjoy your meal!",
+      "youglish": "https://youglish.com/pronounce/Buen_provecho/spanish/es"
+    },
+    {
+      "es": "¡Igualmente!",
+      "category": "En la mesa",
+      "en": "You too!"
+    },
+    {
+      "es": "Una servilleta, por favor.",
+      "category": "En la mesa",
+      "en": "A napkin, please."
+    },
+    {
+      "es": "Un tenedor, por favor.",
+      "category": "En la mesa",
+      "en": "A fork, please."
+    },
+    {
+      "es": "Una cuchara, por favor.",
+      "category": "En la mesa",
+      "en": "A spoon, please."
+    },
+    {
+      "es": "¿Quieres?",
+      "category": "En la mesa",
+      "en": "Want some?"
+    },
+    {
+      "es": "¿Quieres más?",
+      "category": "En la mesa",
+      "en": "Want more?"
+    },
+    {
+      "es": "Sí, por favor.",
+      "category": "En la mesa",
+      "en": "Yes, please."
+    },
+    {
+      "es": "No quiero, gracias.",
+      "category": "En la mesa",
+      "en": "No, thanks."
+    },
+    {
+      "es": "¡Yo quiero!",
+      "category": "En la mesa",
+      "en": "I want some!"
+    },
+    {
+      "es": "Toma.",
+      "category": "En la mesa",
+      "en": "Here you go."
+    },
+    {
+      "es": "¿Te gusta?",
+      "category": "Hablar de la comida",
+      "en": "Do you like it?"
+    },
+    {
+      "es": "Me gusta. / No me gusta.",
+      "category": "Hablar de la comida",
+      "en": "I like it. / I don't like it.",
+      "youglish": "https://youglish.com/pronounce/Me_gusta/spanish/es"
+    },
+    {
+      "es": "¡Está muy rico!",
+      "category": "Hablar de la comida",
+      "en": "It's delicious!",
+      "youglish": "https://youglish.com/pronounce/Está_muy_rico/spanish/es"
+    },
+    {
+      "es": "Más o menos.",
+      "category": "Hablar de la comida",
+      "en": "So-so."
+    },
+    {
+      "es": "Lleva… / No lleva…",
+      "category": "Hablar de la comida",
+      "en": "It has… / It doesn't have…"
+    },
+    {
+      "es": "¿Qué lleva?",
+      "category": "Hablar de la comida",
+      "en": "What's in it?"
+    },
+    {
+      "es": "¿Lleva tomate?",
+      "category": "Hablar de la comida",
+      "en": "Does it have tomato?"
+    },
+    {
+      "es": "¿Tú qué crees?",
+      "category": "Hablar de la comida",
+      "en": "What do you think?"
+    },
+    {
+      "es": "Creo que sí. / Creo que no.",
+      "category": "Hablar de la comida",
+      "en": "I think so. / I don't think so.",
+      "youglish": "https://youglish.com/pronounce/Creo_que/spanish/es"
+    },
+    {
+      "es": "¡Pica! / picante",
+      "category": "Hablar de la comida",
+      "en": "It's spicy! / spicy"
+    },
+    {
+      "es": "¿Cuál cuesta más?",
+      "category": "Adivina",
+      "en": "Which one costs more?",
+      "youglish": "https://youglish.com/pronounce/Cuesta_más/spanish/es"
+    },
+    {
+      "es": "Creo que este pincho cuesta más.",
+      "category": "Adivina",
+      "en": "I think this pincho costs more."
+    },
+    {
+      "es": "Creo que este cuesta menos.",
+      "category": "Adivina",
+      "en": "I think this one costs less."
+    },
+    {
+      "es": "¿Cuál es rusa y cuál es española?",
+      "category": "Adivina",
+      "en": "Which is Russian and which is Spanish?"
+    },
+    {
+      "es": "Creo que la verde es rusa.",
+      "category": "Adivina",
+      "en": "I think the green one is Russian. (este/esta and el/la follow the noun: la ensaladilla → la verde, la roja; el jamón → el amarillo, el azul; el pincho → este pincho)"
+    },
+    {
+      "es": "Creo que la roja es española.",
+      "category": "Adivina",
+      "en": "I think the red one is Spanish."
+    },
+    {
+      "es": "¿Cuál es serrano y cuál es ibérico?",
+      "category": "Adivina",
+      "en": "Which is serrano and which is ibérico?"
+    },
+    {
+      "es": "Creo que el amarillo es serrano.",
+      "category": "Adivina",
+      "en": "I think the yellow one is serrano."
+    },
+    {
+      "es": "Creo que el azul es ibérico.",
+      "category": "Adivina",
+      "en": "I think the blue one is ibérico."
+    },
+    {
+      "es": "¿Cómo te llamas?",
+      "category": "Preguntas para un invitado",
+      "en": "What's your name?"
+    },
+    {
+      "es": "¿De dónde eres?",
+      "category": "Preguntas para un invitado",
+      "en": "Where are you from?"
+    },
+    {
+      "es": "¿Tienes hermanos?",
+      "category": "Preguntas para un invitado",
+      "en": "Do you have brothers or sisters?"
+    },
+    {
+      "es": "¿Tienes gatos?",
+      "category": "Preguntas para un invitado",
+      "en": "Do you have cats?"
+    },
+    {
+      "es": "¿En qué trabajas?",
+      "category": "Preguntas para un invitado",
+      "en": "What's your job?"
+    },
+    {
+      "es": "¿Dónde trabajas?",
+      "category": "Preguntas para un invitado",
+      "en": "Where do you work?"
+    },
+    {
+      "es": "¿Hablas inglés?",
+      "category": "Preguntas para un invitado",
+      "en": "Do you speak English?"
+    },
+    {
+      "es": "¿Cuánto tiempo llevas en Irlanda?",
+      "category": "Preguntas para un invitado",
+      "en": "How long have you been in Ireland?"
+    },
+    {
+      "es": "¿Te gusta Irlanda? ¿Y Clonmel?",
+      "category": "Preguntas para un invitado",
+      "en": "Do you like Ireland? And Clonmel?"
+    },
+    {
+      "es": "¿Te gusta viajar?",
+      "category": "Preguntas para un invitado",
+      "en": "Do you like travelling?"
+    },
+    {
+      "es": "¿Viajas mucho?",
+      "category": "Preguntas para un invitado",
+      "en": "Do you travel a lot?"
+    },
+    {
+      "es": "¡Feliz Navidad!",
+      "category": "Navidad",
+      "en": "Merry Christmas!",
+      "youglish": "https://youglish.com/pronounce/Feliz_Navidad/spanish/es"
+    },
+    {
+      "es": "¡Próspero Año Nuevo!",
+      "category": "Navidad",
+      "en": "Happy New Year!"
+    },
+    {
+      "es": "¡Felices fiestas!",
+      "category": "Navidad",
+      "en": "Happy holidays!"
+    }
+  ],
+  "phraseBank": [
+    "Hola",
+    "Adiós",
+    "Hasta luego",
+    "Gracias",
+    "Vale",
+    "Qué bien",
+    "Sí",
+    "No",
+    "el pan con tomate",
+    "el pan de cristal",
+    "la gilda",
+    "el pincho",
+    "pintxo",
+    "el pincho de cangrejo",
+    "el tartar de fuet",
+    "la ensaladilla rusa",
+    "el jamón serrano",
+    "el jamón ibérico",
+    "el melón",
+    "el turrón",
+    "el polvorón",
+    "el alfajor",
+    "el Caga tió",
+    "el pan",
+    "el tomate",
+    "el ajo",
+    "el aceite de oliva",
+    "la sal",
+    "la aceituna",
+    "la anchoa",
+    "la guindilla",
+    "la lechuga",
+    "los palitos de cangrejo",
+    "el huevo",
+    "la mayonesa",
+    "las gambas",
+    "la cebolla",
+    "los pepinillos",
+    "la mostaza",
+    "el queso",
+    "la manzana",
+    "la patata",
+    "la zanahoria",
+    "el atún",
+    "los guisantes",
+    "¡Buen provecho!",
+    "¡Igualmente!",
+    "Una servilleta, por favor.",
+    "Un tenedor, por favor.",
+    "Una cuchara, por favor.",
+    "¿Quieres?",
+    "¿Quieres más?",
+    "Sí, por favor.",
+    "No quiero, gracias.",
+    "¡Yo quiero!",
+    "Toma.",
+    "¿Te gusta?",
+    "Me gusta.",
+    "No me gusta.",
+    "¡Está muy rico!",
+    "Más o menos.",
+    "Lleva…",
+    "No lleva…",
+    "¿Qué lleva?",
+    "¿Lleva tomate?",
+    "¿Tú qué crees?",
+    "Creo que sí.",
+    "Creo que no.",
+    "¡Pica!",
+    "picante",
+    "¿Cuál cuesta más?",
+    "Creo que este pincho cuesta más.",
+    "Creo que este cuesta menos.",
+    "¿Cuál es rusa y cuál es española?",
+    "Creo que la verde es rusa.",
+    "Creo que la roja es española.",
+    "¿Cuál es serrano y cuál es ibérico?",
+    "Creo que el amarillo es serrano.",
+    "Creo que el azul es ibérico.",
+    "¿Cómo te llamas?",
+    "¿De dónde eres?",
+    "¿Tienes hermanos?",
+    "¿Tienes gatos?",
+    "¿En qué trabajas?",
+    "¿Dónde trabajas?",
+    "¿Hablas inglés?",
+    "¿Cuánto tiempo llevas en Irlanda?",
+    "¿Te gusta Irlanda? ¿Y Clonmel?",
+    "¿Te gusta viajar?",
+    "¿Viajas mucho?",
+    "¡Feliz Navidad!",
+    "¡Próspero Año Nuevo!",
+    "¡Felices fiestas!"
+  ],
+  "speakingPractice": {
+    "scenario": "You are a friendly Spanish friend at a Christmas tapas table with the student. Offer food, ask if they like it, play a guessing game about the dishes, and ask a few guest questions. Only use phrases from this page and earlier classes, keep replies short, and correct gently.",
+    "goalOrder": [
+      "Start by offering something, e.g. '¿Quieres pan con tomate?' or '¿Quieres una gilda?' - react with 'Toma.' if they say yes",
+      "Ask '¿Te gusta?' and react: if they like it, say '¡Está muy rico!'; if 'más o menos', ask '¿Qué lleva?' or offer something else",
+      "Play the guessing game: ask '¿Cuál cuesta más?', '¿Cuál es rusa y cuál es española?', or '¿Cuál es serrano y cuál es ibérico?' and react to their guess with 'Creo que sí.' or 'Creo que no.'",
+      "Ask a few guest questions, one at a time, reacting briefly before the next: '¿Cómo te llamas?', '¿De dónde eres?', '¿Tienes hermanos?', '¿Tienes gatos?', '¿En qué trabajas?', '¿Dónde trabajas?', '¿Hablas inglés?', '¿Cuánto tiempo llevas en Irlanda?', '¿Te gusta Irlanda? ¿Y Clonmel?', '¿Te gusta viajar?', '¿Viajas mucho?'",
+      "Close warmly with '¡Feliz Navidad!' or '¡Felices fiestas!'",
+      "Keep every reply short (1-2 sentences), in Spain Spanish, tú form"
+    ],
+    "openingLine": "¡Hola! ¿Quieres pan con tomate?"
+  }
+}
