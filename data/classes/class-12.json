@@ -2,7 +2,7 @@
   "id": "class-12",
   "number": 12,
   "title": "Navidad: tapas y pinchos",
-  "theme": "A Christmas tasting class: taste Spanish tapas and pinchos, say what you like, guess which dish is which, and finish by hitting the Caga tió, a Catalan Christmas log that \"gives\" sweets.",
+  "theme": "A Christmas tasting class: taste Spanish tapas and pinchos, say what you like, and finish by hitting the Caga tió, a Catalan Christmas log that \"gives\" sweets.",
   "vocab": [
     {
       "es": "el pan con tomate",
@@ -294,112 +294,6 @@
       "youglish": "https://youglish.com/pronounce/Creo_que/spanish/es"
     },
     {
-      "es": "¡Pica! / picante",
-      "category": "Hablar de la comida",
-      "en": "It's spicy! / spicy"
-    },
-    {
-      "es": "¿Cuál cuesta más?",
-      "category": "Adivina",
-      "en": "Which one costs more?",
-      "youglish": "https://youglish.com/pronounce/Cuesta_más/spanish/es"
-    },
-    {
-      "es": "Creo que este pincho cuesta más.",
-      "category": "Adivina",
-      "en": "I think this pincho costs more."
-    },
-    {
-      "es": "Creo que este cuesta menos.",
-      "category": "Adivina",
-      "en": "I think this one costs less."
-    },
-    {
-      "es": "¿Cuál es rusa y cuál es española?",
-      "category": "Adivina",
-      "en": "Which is Russian and which is Spanish?"
-    },
-    {
-      "es": "Creo que la verde es rusa.",
-      "category": "Adivina",
-      "en": "I think the green one is Russian. (este/esta and el/la follow the noun: la ensaladilla → la verde, la roja; el jamón → el amarillo, el azul; el pincho → este pincho)"
-    },
-    {
-      "es": "Creo que la roja es española.",
-      "category": "Adivina",
-      "en": "I think the red one is Spanish."
-    },
-    {
-      "es": "¿Cuál es serrano y cuál es ibérico?",
-      "category": "Adivina",
-      "en": "Which is serrano and which is ibérico?"
-    },
-    {
-      "es": "Creo que el amarillo es serrano.",
-      "category": "Adivina",
-      "en": "I think the yellow one is serrano."
-    },
-    {
-      "es": "Creo que el azul es ibérico.",
-      "category": "Adivina",
-      "en": "I think the blue one is ibérico."
-    },
-    {
-      "es": "¿Cómo te llamas?",
-      "category": "Preguntas para un invitado",
-      "en": "What's your name?"
-    },
-    {
-      "es": "¿De dónde eres?",
-      "category": "Preguntas para un invitado",
-      "en": "Where are you from?"
-    },
-    {
-      "es": "¿Tienes hermanos?",
-      "category": "Preguntas para un invitado",
-      "en": "Do you have brothers or sisters?"
-    },
-    {
-      "es": "¿Tienes gatos?",
-      "category": "Preguntas para un invitado",
-      "en": "Do you have cats?"
-    },
-    {
-      "es": "¿En qué trabajas?",
-      "category": "Preguntas para un invitado",
-      "en": "What's your job?"
-    },
-    {
-      "es": "¿Dónde trabajas?",
-      "category": "Preguntas para un invitado",
-      "en": "Where do you work?"
-    },
-    {
-      "es": "¿Hablas inglés?",
-      "category": "Preguntas para un invitado",
-      "en": "Do you speak English?"
-    },
-    {
-      "es": "¿Cuánto tiempo llevas en Irlanda?",
-      "category": "Preguntas para un invitado",
-      "en": "How long have you been in Ireland?"
-    },
-    {
-      "es": "¿Te gusta Irlanda? ¿Y Clonmel?",
-      "category": "Preguntas para un invitado",
-      "en": "Do you like Ireland? And Clonmel?"
-    },
-    {
-      "es": "¿Te gusta viajar?",
-      "category": "Preguntas para un invitado",
-      "en": "Do you like travelling?"
-    },
-    {
-      "es": "¿Viajas mucho?",
-      "category": "Preguntas para un invitado",
-      "en": "Do you travel a lot?"
-    },
-    {
       "es": "¡Feliz Navidad!",
       "category": "Navidad",
       "en": "Merry Christmas!",
@@ -485,39 +379,15 @@
     "¿Tú qué crees?",
     "Creo que sí.",
     "Creo que no.",
-    "¡Pica!",
-    "picante",
-    "¿Cuál cuesta más?",
-    "Creo que este pincho cuesta más.",
-    "Creo que este cuesta menos.",
-    "¿Cuál es rusa y cuál es española?",
-    "Creo que la verde es rusa.",
-    "Creo que la roja es española.",
-    "¿Cuál es serrano y cuál es ibérico?",
-    "Creo que el amarillo es serrano.",
-    "Creo que el azul es ibérico.",
-    "¿Cómo te llamas?",
-    "¿De dónde eres?",
-    "¿Tienes hermanos?",
-    "¿Tienes gatos?",
-    "¿En qué trabajas?",
-    "¿Dónde trabajas?",
-    "¿Hablas inglés?",
-    "¿Cuánto tiempo llevas en Irlanda?",
-    "¿Te gusta Irlanda? ¿Y Clonmel?",
-    "¿Te gusta viajar?",
-    "¿Viajas mucho?",
     "¡Feliz Navidad!",
     "¡Próspero Año Nuevo!",
     "¡Felices fiestas!"
   ],
   "speakingPractice": {
-    "scenario": "You are a friendly Spanish friend at a Christmas tapas table with the student. Offer food, ask if they like it, play a guessing game about the dishes, and ask a few guest questions. Only use phrases from this page and earlier classes, keep replies short, and correct gently.",
+    "scenario": "You are a friendly Spanish friend at a Christmas tapas table with the student. Offer food and ask if they like it. Only use phrases from this page and earlier classes, keep replies short, and correct gently.",
     "goalOrder": [
       "Start by offering something, e.g. '¿Quieres pan con tomate?' or '¿Quieres una gilda?' - react with 'Toma.' if they say yes",
       "Ask '¿Te gusta?' and react: if they like it, say '¡Está muy rico!'; if 'más o menos', ask '¿Qué lleva?' or offer something else",
-      "Play the guessing game: ask '¿Cuál cuesta más?', '¿Cuál es rusa y cuál es española?', or '¿Cuál es serrano y cuál es ibérico?' and react to their guess with 'Creo que sí.' or 'Creo que no.'",
-      "Ask a few guest questions, one at a time, reacting briefly before the next: '¿Cómo te llamas?', '¿De dónde eres?', '¿Tienes hermanos?', '¿Tienes gatos?', '¿En qué trabajas?', '¿Dónde trabajas?', '¿Hablas inglés?', '¿Cuánto tiempo llevas en Irlanda?', '¿Te gusta Irlanda? ¿Y Clonmel?', '¿Te gusta viajar?', '¿Viajas mucho?'",
       "Close warmly with '¡Feliz Navidad!' or '¡Felices fiestas!'",
       "Keep every reply short (1-2 sentences), in Spain Spanish, tú form"
     ],
