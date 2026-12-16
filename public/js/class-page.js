@@ -50,12 +50,39 @@ async function initClassPage() {
   const vocabSection = document.getElementById('section-vocab');
   const vocabNavLink = document.querySelector('#section-menu a[href="#section-vocab"]');
   if (Array.isArray(classData.vocab) && classData.vocab.length) {
-    renderVocabList(document.getElementById('vocab-list'), classData.vocab, speechSupported);
+    let vocabListEl = document.getElementById('vocab-list');
+
+    // A class can optionally collapse its main vocab list behind a closed-
+    // by-default <details> toggle (e.g. Class 12's menu/ingredients list,
+    // so the phrase categories read as the primary content on the page).
+    if (classData.vocabToggleLabel) {
+      const details = document.createElement('details');
+      details.id = 'vocab-toggle';
+      const summary = document.createElement('summary');
+      summary.textContent = classData.vocabToggleLabel;
+      details.appendChild(summary);
+      vocabListEl.replaceWith(details);
+      details.appendChild(vocabListEl);
+    }
+
+    renderVocabList(vocabListEl, classData.vocab, speechSupported);
 
     const passiveBlock = document.getElementById('passive-vocab-block');
     if (Array.isArray(classData.passiveVocab) && classData.passiveVocab.length) {
       renderVocabList(document.getElementById('passive-vocab-list'), classData.passiveVocab, speechSupported);
       passiveBlock.hidden = false;
+
+      // A class can override (or, with an empty string, hide) the default
+      // "Also good to recognize" heading when this list is actually its
+      // main phrase content rather than passive recognition-only material.
+      const passiveHeadingEl = document.getElementById('passive-vocab-heading');
+      if (passiveHeadingEl && classData.passiveVocabHeading !== undefined) {
+        if (classData.passiveVocabHeading) {
+          passiveHeadingEl.textContent = classData.passiveVocabHeading;
+        } else {
+          passiveHeadingEl.hidden = true;
+        }
+      }
     }
   } else {
     if (vocabSection) vocabSection.remove();

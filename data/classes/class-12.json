@@ -3,6 +3,8 @@
   "number": 12,
   "title": "Navidad: tapas y pinchos",
   "theme": "A Christmas tasting class: taste Spanish tapas and pinchos, say what you like, and finish by hitting the Caga tió, a Catalan Christmas log that \"gives\" sweets.",
+  "vocabToggleLabel": "Show menu & ingredients vocabulary",
+  "passiveVocabHeading": "",
   "vocab": [
     {
       "es": "el pan con tomate",
